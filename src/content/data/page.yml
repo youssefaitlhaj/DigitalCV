@@ -69,7 +69,7 @@ sections:
     motto:
       en: Maybe difficult but not impossible
       de: Vielleicht schwierig, aber nicht unmöglich
-    showMotto: true
+    showMotto: false
   - type: statement
     id: statement
     title:
@@ -78,7 +78,7 @@ sections:
     visible: true
     inMenu: false
     animate: true
-    inPdf: true
+    inPdf: false
     text:
       en: Seven years on one product. I joined Imbus as a student, <span class="c-accent">stayed through my whole degree</span>, and never left. Today I build it full time.
       de: Sieben Jahre an einem Produkt. Ich bin bei Imbus als Student eingestiegen, <span class="c-accent">bin während meines ganzen Studiums geblieben</span> und nie gegangen. Heute entwickle ich es in Vollzeit.
@@ -90,7 +90,7 @@ sections:
     visible: true
     inMenu: false
     animate: true
-    inPdf: true
+    inPdf: false
     items:
       - label:
           en: years building TestBench
@@ -324,7 +324,7 @@ sections:
     visible: false
     inMenu: true
     animate: true
-    inPdf: true
+    inPdf: false
     items:
       - inPdf: true
         description:
