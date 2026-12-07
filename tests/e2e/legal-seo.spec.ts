@@ -50,3 +50,13 @@ test("no analytics script outside production", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator('script[data-website-id]')).toHaveCount(0);
 });
+
+test("robots.txt points to a sitemap listing both home pages; og:image is set", async ({ page, request }) => {
+  const robots = await (await request.get("/robots.txt")).text();
+  expect(robots).toMatch(/^Sitemap: https:\/\/.+\/sitemap\.xml$/m);
+  const sitemap = await (await request.get("/sitemap.xml")).text();
+  expect(sitemap).toMatch(/<loc>https:\/\/[^<]+\/<\/loc>/);
+  expect(sitemap).toMatch(/<loc>https:\/\/[^<]+\/de\/<\/loc>/);
+  await page.goto("/");
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", /^https:\/\/.+\.jpg$/);
+});

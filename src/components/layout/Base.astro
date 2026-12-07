@@ -5,6 +5,8 @@ import { LOCALES, dirFor, pathFor, DEFAULT_LOCALE, type Locale } from "../../i18
 import { getContent } from "../../content/repository";
 import { paletteCss, backgrounds } from "../../lib/palettes";
 import Analytics from "./Analytics.astro";
+import { getImage } from "astro:assets";
+import { resolveImage } from "../../lib/image-resolver";
 
 interface Props {
   locale: Locale;
@@ -17,7 +19,10 @@ interface Props {
 }
 
 const { locale, title, description, path = "/", analytics = true } = Astro.props;
-const { site } = getContent();
+const { site, page } = getContent();
+// Search results and link previews show the hero portrait.
+const portrait = page.sections.find((s) => s.type === "hero")?.portrait;
+const ogImage = portrait && (await getImage({ src: resolveImage(portrait), width: 463, format: "jpg" }));
 const canonical = new URL(pathFor(locale, path), site.siteUrl);
 const alternates = LOCALES.map((l) => ({ hreflang: l, href: new URL(pathFor(l, path), site.siteUrl).href }));
 const bg = backgrounds[site.palette.background];
@@ -40,7 +45,11 @@ const css = paletteCss(site.palette.accent, site.palette.background);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical.href} />
     <meta property="og:locale" content={locale === "de" ? "de_DE" : "en_US"} />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:site_name" content={site.name} />
+    {ogImage && <meta property="og:image" content={new URL(ogImage.src, site.siteUrl).href} />}
+    {ogImage && portrait && <meta property="og:image:alt" content={portrait.alt[locale]} />}
+    {/* "summary": the portrait is tall, a large card would crop the face. */}
+    <meta name="twitter:card" content="summary" />
     <meta name="theme-color" content={bg.light.bg} media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content={bg.dark.bg} media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
