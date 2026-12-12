@@ -54,8 +54,8 @@ sections:
             de: lernt schnell
           - en: team player
             de: Teamplayer
-          - en: asks if he don't know
-            de: Fragt falls er nicht weißt
+          - en: asks when he doesn't know
+            de: fragt nach, wenn er etwas nicht weiß
     portrait:
       alt:
         de: Porträt von Youssef Ait Lhaj
@@ -193,7 +193,7 @@ sections:
           de: Erster Commit
         text:
           en: 'Internship at NT SOFT: built a store management application in C# and MS SQL Server.'
-          de: 'Praktikum bei NT SOFT: eine Anwendung zur Ladenverwaltung in C# und MS SQL Server entwickelt.'
+          de: 'Praktikum bei NT SOFT: eine Anwendung zur Lagerverwaltung in C# und MS SQL Server entwickelt.'
         caption:
           en: NT SOFT · Casablanca
           de: NT SOFT · Casablanca
@@ -227,10 +227,10 @@ sections:
         de: 'Angefangen hat der Weg in Casablanca, mit einem Fachtechnikerdiplom, einem Bachelor-Abschluss und drei Praktika: ein Softwarehaus, ein Transportversicherer, ein Umweltbildungsverein. Eine Lagerverwaltung zu bauen, eine Versicherungsanwendung ins Web zu holen und das Programm eines Vereins online zu bringen, hat mir gezeigt, wie unterschiedlich dasselbe Handwerk aussieht, je nachdem, wem es dient.'
       - en: Then I moved to Germany, took a second bachelor's at the University of Bamberg in Software Systems Science, and kept building the whole way through.
         de: Dann bin ich nach Deutschland gezogen, habe an der Universität Bamberg einen zweiten Bachelor in Software Systems Science gemacht und die ganze Zeit über weiter entwickelt.
-      - en: I work in Java, C#, and .NET, with SQL underneath and the web on top.
-        de: Ich arbeite mit Java, C# und .NET, mit SQL darunter und dem Web darüber.
-      - en: I also speak four languages, which has been quietly useful in a field where most of the work is understanding what someone actually meant.
-        de: Außerdem spreche ich vier Sprachen — was sich in einem Beruf, in dem es meistens darum geht zu verstehen, was jemand eigentlich gemeint hat, still und leise als nützlich erwiesen hat.
+      - en: At work I build in Java on top of SQL databases; on my own projects, in TypeScript and React.
+        de: Beruflich entwickle ich in Java auf SQL-Datenbanken, in eigenen Projekten mit TypeScript und React.
+      - en: I also speak five languages, which has been quietly useful in a field where most of the work is understanding what someone actually meant.
+        de: Außerdem spreche ich fünf Sprachen — was sich in einem Beruf, in dem es meistens darum geht zu verstehen, was jemand eigentlich gemeint hat, still und leise als nützlich erwiesen hat.
   - type: timeline
     id: experience
     title:
@@ -270,8 +270,8 @@ sections:
         start: 2019-08
         end: 2026-01
         description:
-          en: Six and a half years part time on the same product, spanning my entire degree. I joined while I started studying and never left.
-          de: Sechseinhalb Jahre in Teilzeit am selben Produkt, über mein gesamtes Studium hinweg. Ich bin dazugekommen, als ich zu studieren begann, und geblieben.
+          en: Six and a half years part time on the same product, spanning my entire degree.
+          de: Sechseinhalb Jahre in Teilzeit am selben Produkt, über mein gesamtes Studium hinweg.
       - inPdf: true
         title:
           en: Web Developer
@@ -321,39 +321,78 @@ sections:
     title:
       en: Personal Projects
       de: Persönliche Projekte
-    visible: false
+    visible: true
     inMenu: true
     animate: true
-    inPdf: false
+    inPdf: true
     items:
       - inPdf: true
         description:
-          en: An AI developed [**_Postgress Web Application_**,](https://shape-shift.vercel.app/) that helps beginner trainee to find a comfortable workout, create a workout plan, and also log the food
-          de: An AI developed _[`Postgress Web Application`](https://shape-shift.vercel.app/)_, that helps beginner trainee to find a comfortable workout, create a workout plan, and also log the food
+          en: A fitness app for beginners and regulars. Plan workouts and log them in a gym mode, log meals by search, barcode or photo, and follow body-composition changes calculated from published equations.
+          de: Eine Fitness-App für Einsteiger und Fortgeschrittene. Trainingspläne erstellen und im Gym-Modus protokollieren, Mahlzeiten per Suche, Barcode oder Foto erfassen und Veränderungen der Körperzusammensetzung nach veröffentlichten Formeln verfolgen.
         pdfDescription:
-          en: I created this app with Claude Code.
-          de: I created this app with Claude Code.
+          en: 'Fitness app: workout plans and logging, a food log with barcode scanning, body-composition tracking.'
+          de: 'Fitness-App: Trainingspläne und -protokoll, Ernährungstagebuch mit Barcode-Scan, Verlauf der Körperzusammensetzung.'
         name:
           en: ShapeShift
           de: ShapeShift
         role:
-          en: Developer, PO, Tester
-          de: Developer, PO, Tester
+          en: Developer & tester · AI-assisted (Claude Code)
+          de: Entwickler & Tester · KI-gestützt (Claude Code)
         tech:
-          - Claude code
+          - React
+          - TypeScript
+          - Fastify
+          - Prisma
+          - PostgreSQL
+          - Docker
+        links:
+          live: https://shape-shift.vercel.app/demo
         confidential: false
       - inPdf: true
         description:
-          en: Expenses Manager. [https://expenger.vercel.app/](https://expenger.vercel.app/)
-          de: Expenses Manager. [https://expenger.vercel.app/](https://expenger.vercel.app/)
+          en: A household budgeting app. Track salary, expenses, recurring costs and budgets, see at a glance what is left to spend this month, and forecast savings. Installable, and works offline.
+          de: Eine App für das Haushaltsbudget. Gehalt, Ausgaben, wiederkehrende Kosten und Budgets erfassen, auf einen Blick sehen, was diesen Monat noch übrig ist, und das Sparen vorausplanen. Installierbar und offline nutzbar.
+        pdfDescription:
+          en: 'Budgeting app: expenses, recurring costs, budgets and savings forecasts; works offline.'
+          de: 'Budget-App: Ausgaben, wiederkehrende Kosten, Budgets und Sparprognosen; offline nutzbar.'
         name:
           en: Expenger
           de: Expenger
         role:
-          en: Developer
-          de: Developer
+          en: Developer & tester · AI-assisted (Claude Code)
+          de: Entwickler & Tester · KI-gestützt (Claude Code)
         tech:
-          - Claude code
+          - React
+          - TypeScript
+          - Supabase
+          - PostgreSQL
+          - PWA
+          - Vitest
+        links:
+          live: https://expenger.vercel.app/demo
+        confidential: false
+      - inPdf: true
+        description:
+          en: A habit tracker for phone, tablet and desktop. Check habits off in a tap, keep streaks honest with rest days, plan daily tasks, and review progress over any period. Push reminders and offline use.
+          de: Ein Habit-Tracker für Smartphone, Tablet und Desktop. Gewohnheiten mit einem Tipp abhaken, Serien mit Ruhetagen ehrlich halten, Tagesaufgaben planen und den Fortschritt über jeden Zeitraum ansehen. Mit Push-Erinnerungen und Offline-Nutzung.
+        pdfDescription:
+          en: 'Habit tracker: streaks with rest days, daily tasks, progress over any period, push reminders.'
+          de: 'Habit-Tracker: Serien mit Ruhetagen, Tagesaufgaben, Fortschritt über jeden Zeitraum, Push-Erinnerungen.'
+        name:
+          en: Ledger
+          de: Ledger
+        role:
+          en: Developer & tester · AI-assisted (Claude Code)
+          de: Entwickler & Tester · KI-gestützt (Claude Code)
+        tech:
+          - React
+          - TypeScript
+          - Firebase
+          - PWA
+          - GitHub Actions
+        links:
+          live: https://ledger-life-goals.vercel.app/demo
         confidential: false
   - type: tags
     id: skills
@@ -421,8 +460,8 @@ sections:
               de: Jira
             inPdf: true
           - label:
-              en: Sprint Management
-              de: Sprint-Management
+              en: Agile (Scrum)
+              de: Agil (Scrum)
             inPdf: true
       - title:
           en: Practice
@@ -438,8 +477,8 @@ sections:
               de: Webentwicklung
             inPdf: true
           - label:
-              en: Vibe Coding
-              de: Vibe Coding
+              en: AI-assisted development (Claude Code)
+              de: KI-gestützte Entwicklung (Claude Code)
             inPdf: true
           - label:
               en: Building AI Skills that simplify IT work
@@ -539,7 +578,7 @@ sections:
     inPdf: true
     heading:
       en: Let's build something worth building.
-      de: Lass uns etwas bauen, das es wert ist.
+      de: Lass uns etwas bauen, das sich lohnt.
     lead:
       en: Open to a conversation about work, or about anything worth building.
       de: Offen für ein Gespräch über Arbeit oder über alles, was sich zu bauen lohnt.

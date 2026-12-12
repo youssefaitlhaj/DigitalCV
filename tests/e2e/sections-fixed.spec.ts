@@ -165,7 +165,7 @@ test.describe("fixed sections, JavaScript disabled", () => {
   test("contact shows the closing line and lead", async ({ page }) => {
     await page.goto("/de/");
     const contact = page.locator('section[data-section="contact"]');
-    await expect(contact.locator("[data-scale-in]")).toHaveText("Lass uns etwas bauen, das es wert ist.");
+    await expect(contact.locator("[data-scale-in]")).toHaveText("Lass uns etwas bauen, das sich lohnt.");
     await expect(contact).toContainText("Offen für ein Gespräch");
     const cv = contact.locator('a[data-umami-event="cv-download"]');
     await expect(cv).toHaveAttribute("href", "/cv/youssef-ait-lhaj-cv-de.pdf");

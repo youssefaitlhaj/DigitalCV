@@ -85,6 +85,13 @@ const title = pick(section.title, locale);
     scrollbar-width: thin;
     scrollbar-color: var(--line) transparent;
   }
+  /* Native sideways scroll (no motion): fade the right edge so cut-off cards read as "more this way". */
+  @media (min-width: 761px) {
+    .track-wrap:not(.pinned) {
+      mask-image: linear-gradient(to right, #000 calc(100% - 96px), transparent);
+      scrollbar-color: var(--muted) transparent;
+    }
+  }
   /* The section clips overflow, so draw the focus ring inside the region. */
   .track-wrap:focus-visible {
     outline-offset: -2px;
